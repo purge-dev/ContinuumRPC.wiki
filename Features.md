@@ -1,4 +1,3 @@
-## Game Status
 Show off your support for Continuum by using this plugin! As you play, your Discord status will be updated with your playing state/current ship/elapsed time. To disable this functionality, you may turn off activity tracking in Discord within the user settings.
 
 ### Launcher
