@@ -1,9 +1,9 @@
 Show off your support for Continuum by using this plugin! As you play, your Discord status will be updated with your playing state/current ship and zone/elapsed time. To disable this functionality, you may turn off activity tracking for Continuum in Discord within the user settings.
 
 ### Launcher
-![Launcher](https://cdn.discordapp.com/attachments/447292498226970644/740141346488188968/unknown.png)
+![Launcher](https://cdn.discordapp.com/attachments/447292498226970644/766948666908213258/unknown.png)
 
-When you first start the game, your presence will first show that you are selecting a zone.
+When you first start the game, your presence will first show that you are selecting a zone and your currently used skin.
 
 ### Playing
 ![Purge playing in a Warbird](https://cdn.discordapp.com/attachments/447292498226970644/740229170289705005/unknown.png)
